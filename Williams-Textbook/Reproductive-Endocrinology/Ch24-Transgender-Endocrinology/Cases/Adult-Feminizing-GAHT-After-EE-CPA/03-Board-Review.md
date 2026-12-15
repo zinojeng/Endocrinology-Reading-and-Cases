@@ -1,30 +1,43 @@
-# 03｜專科考試與口試複習地圖
+# 03｜專科口試｜性腺軸、性發育差異與成人女性化 GAHT
 
-[回病例](README.md) · [病史與檢驗](01-History-Examination-and-Labs.md) · [治療與追蹤](02-Treatment-and-Follow-Up.md)
+[回病例](README.md) · [FellowCamp 閱讀路線](../../../../../FellowCamp/2026/病例延伸-成人女性化GAHT.md)
 
-**FellowCamp 確實列出 transgender 的讀頁提示。** 已核對陳昱勳醫師備考投影片 PDF 第 6 頁，Life span 分割讀本欄位有 transgender。可直接用本章對照成人療程。遠端 Exam Bank 主分支未見 Ch.21／24 獨立題組。公開資料可追到的明示考點，最貼近 **PRL 檢驗陷阱、PA 篩檢與用藥干擾、HPG 軸與 GnRH agonist**。具體 GAHT 題型是由病例和教材延伸。 [FellowCamp 逐場對照及分段準備](../../../../../FellowCamp/2026/病例延伸-成人女性化GAHT.md) · [公開考點地圖](../../../../_teaching/EXAM-HIGH-YIELD.md)
+**備考依據。** FellowCamp 2026 原投影片第 6 頁的 Sex／Life span 選讀包括 **SRY、LH／T 分泌、SHBG、Klinefelter、Kallmann、青春期延遲及 transgender**。下文是用 **Williams Ch.21＋Ch.24** 搭配這個病例設計的練習題。 [FellowCamp 原投影片，第 6 頁](../../../../../FellowCamp/2026/_source/01-糖尿病-slides.pdf#page=6)
 
-## 建議先複習的七個決策
+## 先把兩個時期講清楚
 
-| 準備方向 | 考場要能解釋 | 回讀章節 |
+| 時期 | 要能畫出的路徑 | 口試要點 |
 |---|---|---|
-| **1. 在治療中解讀 E2 與 T** | 能把 **ng/mL × 100＝ng/dL**。能解釋 EE 無法用普通 E2 檢驗定量，低 E2 可與足夠的 T 抑制同時出現。知道何時需與檢驗科討論低濃度 LC–MS/MS | [Ch.24 女性化療程](../../04-Adult-Feminizing-Therapy.md) · [Ch.6 Gonadotropin](../../../../Hypothalamus-and-Pituitary/Ch06-Pituitary-Physiology-and-Diagnostic-Evaluation/05-Gonadotropin-Axis.md) |
-| **2. 對輕度 PRL 升高選下一步** | 問藥物與症狀，複測、排甲低／腎功能不全，持續無症狀時想 macroprolactin，持續無解釋或有視野警訊時想 MRI。在已有**大鞍區病灶且 PRL 與腫瘤大小不成比例**的延伸情境才想 hook effect 與稀釋 | [Ch.6 PRL 軸](../../../../Hypothalamus-and-Pituitary/Ch06-Pituitary-Physiology-and-Diagnostic-Evaluation/02-Prolactin-Axis.md) · [Ch.7 Prolactinomas](../../../../Hypothalamus-and-Pituitary/Ch07-Pituitary-Adenomas-and-Masses/06-Prolactinomas.md) |
-| **3. 選可監測的 estrogen 路徑** | 說明 EE 的 VTE 與檢驗問題、經皮選擇的理由與限制、目標 T／E2、以及為什麼換藥後要重測 | [Ch.24 女性化療程，Table 24.3、Box 24.4](../../04-Adult-Feminizing-Therapy.md) |
-| **4. 以作用位點比較 antiandrogen** | CPA 抗雄性素作用兼抑 gonadotropins，spironolactone 兼 MR antagonism，GnRH agonist 抑性腺軸，5α-reductase inhibitor 作用於 DHT 轉換。把機轉接到 PRL、K、血壓及監測 | [Ch.24 女性化療程](../../04-Adult-Feminizing-Therapy.md) · [Ch.21 Androgen Synthesis and Action](../../../Ch21-Differences-of-Sex-Development/04-XY-Androgen-Synthesis-and-Action.md) |
-| **5. 連接青春期前缺乏、先天 DSD 與成人藥物抑制的生理** | 低 T 加低／低正常 LH/FSH 是一種生化型態。用青春期、器官及治療史分流。從 Ch.21 學 T、DHT、AMH 的不同訊號，本案的治療評估依成人的目標與暴露 | [Ch.21 發育與 HPG 軸](../../../Ch21-Differences-of-Sex-Development/01-Reproductive-Development-and-Mini-Puberty.md) · [Ch.6 Gonadotropin](../../../../Hypothalamus-and-Pituitary/Ch06-Pituitary-Physiology-and-Diagnostic-Evaluation/05-Gonadotropin-Axis.md) |
-| **6. Spironolactone 在 GAHT 和 PA 的交集** | 先驗 K／Cr。確診高血壓後若要查 PA，理解 MRA、K 狀態、口服 EE／progestin 與 renin 測法對 ARR 的影響。能說明為何一筆診間 BP 不能直接診斷 PA | [Ch.13 PA 評估](../../../../Adrenal/Ch13-The-Adrenal-Cortex/04-Primary-Aldosteronism-Screening-and-Subtyping.md) |
-| **7. 生育與器官清單** | 了解低 T 無法證明無精症，能說出 sperm cryopreservation 與轉介。能按保留器官、年齡、暴露和個人風險說明照護，並解釋手術如何改變抑制與替代需求 | [Ch.24 手術與長期追蹤](../../06-Surgery-Screening-and-Research.md) |
+| **胎兒性發育** | SRY／SOX9 支持睪丸分化。**Sertoli → AMH** 促進 Müllerian duct 退化。**Leydig → T** 支持 Wolffian duct。**T → DHT** 經 SRD5A2 促進外生殖器和攝護腺分化。**AR** 介導雄性素在組織的作用 | 給定子宮、性腺、青春期或體毛資訊，先定位在**性腺分化、雄性素合成、轉換或受體作用**哪一層 |
+| **青春期至成人** | 脈衝 GnRH → LH／FSH。LH 刺激 Leydig 產生 T，FSH 與睪丸內 T 支持 Sertoli 功能及生精。性類固醇回饋調節軸線 | 本例已有治療暴露。EE／CPA 下 LH／FSH、T 低可與抑制相容。持續給 GnRH agonist 時，先 flare，後 downregulation |
+| **成人女性化療程** | 確認 EE／CPA 使用時序 → 改用可監測的 17β-E2 → 依新方案的 T、臨床目標、性功能與生育調整 | **T 0.35 ng/mL＝35 ng/dL**。低 E2 無法表示 EE 暴露不足。停 CPA 後追蹤 T，並問本人希望保留的功能 |
 
-**CPA 劑量題要說出來源與年份。** ES 2017 Table 11 列單方 **25–50 mg/day**，SOC8 Appendix C Table 4 列 **10 mg/day**，Williams 15e Table 24.3 列 **10–25 mg/day**。Diane-35 的 **2 mg／錠** 是含 EE 的複方成分量。ENIGI 隊列中，合併 estradiol 時 **10 mg 組與較高劑量組的 T 抑制相近**，較高劑量組的 PRL 較高。回答時連到 **CPA 累積暴露與 meningioma**，以及本病例為何先核對實際服藥。 [ES 2017，Table 11](https://doi.org/10.1210/jc.2017-01658) · [WPATH SOC8，Appendix C](https://doi.org/10.1080/26895269.2022.2100644) · [Williams Ch.24，Table 24.3](../../04-Adult-Feminizing-Therapy.md) · [ENIGI 隊列](https://doi.org/10.1210/clinem/dgab427) · [EMA 安全資料](https://www.ema.europa.eu/en/documents/referral/cyproterone-article-31-referral-restrictions-use-cyproterone-due-meningioma-risk_en.pdf)
+[Williams Ch.21，Fig. 21.1–21.2](../../../Ch21-Differences-of-Sex-Development/01-Reproductive-Development-and-Mini-Puberty.md) · [FellowCamp 11，§1、§8](../../../../../FellowCamp/2026/11-性腺-生殖內分泌.md) · [Williams Ch.24，Table 24.3／Box 24.4](../../04-Adult-Feminizing-Therapy.md)
 
-## 口試時，把順序說清楚
+## 變題｜題幹加上發育線索，才把 DSD 納入鑑別
 
-1. **用一句話表述。** 成年人尋求女性化 GAHT，既往 EE／CPA 使用與末次給藥待釐清，目前 T 已抑低，合併一次收縮壓偏高、輕度 PRL 上升與血鉀資料缺失。
-2. **把資料拆成三組。** 目標與器官來自病史，E2／T／PRL 先按用藥與檢驗法解讀，BP／K／VTE 再決定安全性與追蹤。
-3. **交代條件式決策。** 安排換成 17β-E2，說明為何偏向某一路徑。何時考慮加 antiandrogen、哪些症狀要提前處理，以及下一次看哪個檢驗。
-4. **收尾要有生育和回診時間。** 先確認保留精子意願與可能的轉介，再交代 BP、藥物、K、T／E2 與 PRL 的各自時程。
+下列是假設的獨立變題。解剖與生化線索需結合用藥史、發育時點及專科評估。
 
-> 📌 **重點 (High-Yield)**
+| 若題幹改成…… | 優先想到 | 怎麼答理由 |
+|---|---|---|
+| **原發性無月經、有乳房、陰毛／腋毛稀少，無子宮，疑有睪丸** | **CAIS**（完全型 androgen insensitivity） | 胎兒 Sertoli 細胞的 AMH 作用可解釋無子宮。AR 作用缺失解釋外部表型與性毛稀少。青春期芳香化可支持乳房發育 |
+| **46,XY、有子宮、乳房發育不足，T／E2 低、gonadotropins 高** | **完全性 46,XY 性腺發育不全** | 未形成有功能的睪丸，AMH 與性類固醇輸出均不足。遺傳確認、性腺風險與照護需由專科規劃 |
+| **出生男性化不足，青春期男性化增加，T/DHT 偏高** | **SRD5A2 缺陷** | T 轉成 DHT 的效率低。比值是線索，需看 T/DHT 的測法、年齡與刺激條件，按指徵分子確認 |
+| **出生男性化不足，青春期有男性化，T/A4 偏低** | **HSD17B3 缺陷** | A4 轉成 T 的步驟受影響。外周轉換可使青春期出現男性化，必要時由專科決定刺激試驗與分子確認 |
+| **外生殖器男性化程度不一、近端尿道下裂或隱睪** | **PAIS、部分性腺發育不全或合成障礙** | 題幹只有外觀不能定位。補內生殖道、睪丸位置、青春期、生化與分子資料 |
+| **用藥前就有延遲青春期或不孕** | 依 LH／FSH 分**原發性睪丸功能低下**與**中樞 GnRH／gonadotropin 不足** | 低 T＋高 gonadotropins，配合小而偏硬的睪丸可想到 Klinefelter。低 T＋低或未代償升高的 gonadotropins，配合嗅覺缺失可想到 Kallmann。以上用於未受外源性荷爾蒙影響的題幹 |
+
+[Williams Ch.21，性染色體差異](../../../Ch21-Differences-of-Sex-Development/02-Sex-Chromosome-and-Ovotesticular-DSD.md) · [Williams Ch.21，雄性素合成與作用](../../../Ch21-Differences-of-Sex-Development/04-XY-Androgen-Synthesis-and-Action.md) · [英國 Society for Endocrinology DSD 指引](https://doi.org/10.1111/cen.14528) · [Endotext，46,XY DSD](https://www.ncbi.nlm.nih.gov/books/NBK279170/) · [Endocrine Society，原發與中樞性低性腺功能](https://academic.oup.com/jcem/article/103/5/1715/4939465)
+
+> **記憶法｜「A 退 Müller、T 留 Wolff、D 塑外、AR 管反應」**
 >
-> **最容易失分的是把低 E2 當成雌激素不足、把 0.35 ng/mL 當成 0.35 ng/dL、看到輕度 PRL 就安排 MRI，以及以正常 creatinine 代替 spironolactone 的血鉀基線。**
+> 如果題目給了比值，再用 **A4 → T → DHT** 判讀。**T/A4 低**想上游 T 生成，**T/DHT 高**想下游 DHT 轉換。
+
+## 一分鐘口試
+
+1. **先問目標與起點。** 希望哪些女性化改變、哪些性功能要保留？用藥前青春期有無自行進展？有沒有早於治療的性發育線索？
+2. **用一句話解釋檢驗。** T 約 35 ng/dL，近期 EE／CPA 可解釋性腺軸抑制。常規 E2 無法量化 EE，因此先確認使用時序。
+3. **提出轉換與追蹤。** 共同決定 17β-E2 路徑，依新療程中一致採樣的 T／E2、臨床效果與性功能決定是否額外抑制 T。
+4. **問精子保存。** 有意願或未決定者，討論精液分析、凍存和生殖轉介。保有睪丸的解剖資訊可用來規劃，低 serum T 無法預測精液結果。
+
+**練習延伸。** 若追問 LH／FSH 低是不是中樞性低性腺功能，先交代 **用藥史與青春期時間軸**。若追問 DSD，要能具體說出哪項**用藥前的解剖、青春期或性腺功能線索**會改變檢查。

@@ -23,6 +23,10 @@
 | 06 | [產前至成人診斷、新生兒流程與遺傳](06-Evaluation-and-Genetic-Testing.md) | Table 21.6–21.9、Box 21.12、Fig. 21.35、21.37 |
 | 07 | [性腺腫瘤、手術、生育與轉銜](07-Tumor-Risk-Lifelong-Care-and-Transition.md) | Table 21.10，書頁 910 年齡別告知圖 |
 
+## 跨章口試練習
+
+- [性發育差異與成人女性化 GAHT](../Ch24-Transgender-Endocrinology/Cases/Adult-Feminizing-GAHT-After-EE-CPA/03-Board-Review.md)。以用藥前發育史和解剖線索練習 DSD 定位，並比較成人治療中的性腺軸抑制。
+
 ## ⭐ High-Yield 速記
 
 - **A 退 Müller、T 留 Wolff、D 塑外**。AMH 影響 Müllerian 退化，T 支持 Wolffian 生殖道，DHT 影響外生殖器與攝護腺。
