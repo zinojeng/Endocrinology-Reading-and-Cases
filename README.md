@@ -23,6 +23,8 @@ Williams Textbook of Endocrinology 章節，由原始 PDF 經 **LlamaParse** 解
 | 🧠 Hypothalamus & Pituitary | Ch.6 | Pituitary Physiology and Diagnostic Evaluation（六大軸線生理與診斷評估） | [Ch6](Williams-Textbook/Hypothalamus-and-Pituitary/Ch06-Pituitary-Physiology-and-Diagnostic-Evaluation/) |
 | 🧠 Hypothalamus & Pituitary | Ch.7 | Pituitary Adenomas and Masses（腺瘤分類、prolactinoma、acromegaly、NFPA、hypophysitis） | [Ch7](Williams-Textbook/Hypothalamus-and-Pituitary/Ch07-Pituitary-Adenomas-and-Masses/) |
 | 🫘 Adrenal | Ch.13 | The Adrenal Cortex（Addison's、Cushing、PA、Incidentaloma/ACC、CAH） | [Ch13](Williams-Textbook/Adrenal/Ch13-The-Adrenal-Cortex/) |
+| Reproductive Endocrinology | Ch.21 | Differences of Sex Development（CAH、XY／XX DSD 與終身照護） | [Ch.21](Williams-Textbook/Reproductive-Endocrinology/Ch21-Differences-of-Sex-Development/) |
+| Reproductive Endocrinology | Ch.24 | Transgender Endocrinology（青春期、成人荷爾蒙治療與長期照護） | [Ch.24](Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/) |
 | 🩸 Diabetes | Ch.36 | Digitized Approaches to Diabetes（CGM、TIR/TBR/TAR、AGP、insulin pump、AID） | [Ch36](Williams-Textbook/Diabetes/Ch36-Digitized-Approaches-to-Diabetes/) |
 | 🩸 Diabetes | Ch.37 | Monogenic Diabetes（MODY、neonatal diabetes、syndromic、孕期處置） | [Ch37](Williams-Textbook/Diabetes/Ch37-Monogenic-Diabetes/) |
 | 🧬 Multisystem & Critical Illness | Ch.42 | Endocrine Neoplasia Syndromes（MEN1–5、MEON） | [Ch42](Williams-Textbook/Multisystem-and-Critical-Illness/Ch42-Endocrine-Neoplasia-Syndromes/) |
