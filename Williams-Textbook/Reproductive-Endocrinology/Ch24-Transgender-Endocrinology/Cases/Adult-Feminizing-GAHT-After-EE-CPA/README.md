@@ -34,6 +34,7 @@
 1. [怎麼問病史、做檢查和看抽血](01-History-Examination-and-Labs.md)
 2. [怎麼換藥、談性功能與生育](02-Treatment-and-Follow-Up.md)
 3. [口試練習與性發育差異比較表](03-Board-Review.md)
+4. [沒有 Diane-35 時，怎麼用現有雌二醇與 Androcur 規格](04-Formulary-Options.md)
 
 > **一句話交班。** 這位成人希望女性化，先前用過 Diane-35。這次睪固酮已低，雌二醇數值也無法反映炔雌醇的作用。先確認用藥前的發育、最後一次用藥和想保留的性功能，再依換藥後的檢驗與身體變化調整。
 
