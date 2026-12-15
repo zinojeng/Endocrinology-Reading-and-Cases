@@ -24,7 +24,7 @@
 
 ### 本病例的選擇點
 
-- **以 17β-estradiol 作為換藥的骨幹。** 若仍在使用 EE／CPA，T 約 35 ng/dL 反映換藥前的抑制程度。可共同討論先用 E2、避免盲目加抗雄性素，再依撤掉 CPA 後的 T、症狀、取藥與抽血時點，決定早期是否加藥。若同時存在會影響本人生活的雄性素作用，且 K 與腎功能可安全監測，也可共同規劃抗雄性素。兩條路徑都要交代複測，因為停 CPA 後 T 可能回升。
+- **以 17β-estradiol 作為換藥的骨幹。** 若仍在使用 EE／CPA，T 約 35 ng/dL 反映換藥前的抑制程度。可共同討論先用 E2、避免盲目加抗雄性素，再依撤掉 CPA 後的 T、症狀、取藥與抽血時點，決定早期是否加藥。SOC8 §12.16 建議對仍有睪丸、且目標是接近典型女性性荷爾蒙濃度的適合對象，將 T 抑制藥物納入療程。若同時存在會影響本人生活的雄性素作用，且 K 與腎功能可安全監測，也可共同規劃抗雄性素。兩條路徑都要交代複測，因為停 CPA 後 T 可能回升。 [WPATH SOC8 §12.16](https://doi.org/10.1080/26895269.2022.2100644)
 - **成年女性化常用參考**為 **T <ins>&lt;50 ng/dL</ins>**、**E2 <ins>100–200 pg/mL</ins>**。這些目標用來解讀可測量的 E2 製劑與對應的採血時點，並搭配個人目標、耐受性與避免超生理暴露。加倍 E2 不保證乳房或其他效果加倍。 [Endocrine Society，Table 15](https://doi.org/10.1210/jc.2017-01658) · [ASRM 2026，荷爾蒙監測](https://www.asrm.org/practice-guidance/practice-committee-documents/transgender-and-gender-diverse-care-a-committee-opinion-2026/)
 - **血壓確認後的進階思考。** ES 2025 條件式建議對已確診高血壓者考慮 PA 篩檢。若打算送 aldosterone／renin／K，且臨床安全，可在 spironolactone 前取得較易判讀的檢體。MRA 可使 renin 上升、造成假陰性。EE／progestin 也可能依 PRA 或 direct renin concentration 測法造成不同比值影響。記錄現用藥與方法，在可行性及安全性下解讀。 [ES 2025 PA 指引與藥物表](https://academic.oup.com/jcem/article/110/9/2453/8196671) · [Williams Ch.13 PA](../../../../Adrenal/Ch13-The-Adrenal-Cortex/04-Primary-Aldosteronism-Screening-and-Subtyping.md)
 
@@ -46,7 +46,7 @@
 | **首年約每 3 個月，穩定後每年 1–2 次** | E2、T、身體變化、情緒與性功能、血壓、風險及耐受性。Spironolactone 另追電解質／腎功能，按共病、交互作用與早期結果調頻 | 就 E2 的藥物途徑、T 抑制、風險與目標一起調整。ES 2017 建議週期性監測 PRL。SOC8 依療程、症狀與個別情況決定。本案已有一次偏高值，應先安排複測 |
 | **穩定期與手術後** | 依仍存的器官、年齡、家族史與荷爾蒙暴露安排篩檢。保有攝護腺者仍按風險及症狀照護。追蹤骨鬆風險，尤其長期低性類固醇或性腺切除後補充中斷 | 切除睪丸後重算抗雄性素需求與 E2 維持，安排骨骼追蹤，並依當事人意願重談性健康與支持 |
 
-[Endocrine Society，Table 15](https://doi.org/10.1210/jc.2017-01658) · [Spironolactone 仿單](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) · [GAHT 與 PRL 回顧](https://doi.org/10.3389/fendo.2025.1608108) · [Williams Ch.24 手術與器官照護](../../06-Surgery-Screening-and-Research.md)
+[UCSF，Table 4 血鉀與腎功能基線](https://transcare.ucsf.edu/guidelines/feminizing-hormone-therapy) · [Endocrine Society，Table 15](https://doi.org/10.1210/jc.2017-01658) · [Spironolactone 仿單](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) · [GAHT 與 PRL 回顧](https://doi.org/10.3389/fendo.2025.1608108) · [Williams Ch.24 手術與器官照護](../../06-Surgery-Screening-and-Research.md)
 
 > 📌 **重點 (High-Yield)**
 >

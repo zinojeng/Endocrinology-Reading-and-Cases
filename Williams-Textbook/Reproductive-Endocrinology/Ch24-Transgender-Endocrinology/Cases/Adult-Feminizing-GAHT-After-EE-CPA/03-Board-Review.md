@@ -16,6 +16,8 @@
 | **6. Spironolactone 在 GAHT 和 PA 的交集** | 先驗 K／Cr。確診高血壓後若要查 PA，理解 MRA、K 狀態、口服 EE／progestin 與 renin 測法對 ARR 的影響。能說明為何一筆診間 BP 不能直接診斷 PA | [Ch.13 PA 評估](../../../../Adrenal/Ch13-The-Adrenal-Cortex/04-Primary-Aldosteronism-Screening-and-Subtyping.md) |
 | **7. 生育與器官清單** | 了解低 T 無法證明無精症，能說出 sperm cryopreservation 與轉介。能按保留器官、年齡、暴露和個人風險說明照護，並解釋手術如何改變抑制與替代需求 | [Ch.24 手術與長期追蹤](../../06-Surgery-Screening-and-Research.md) |
 
+**CPA 劑量題要說出來源與年份。** ES 2017 Table 11 列單方 **25–50 mg/day**，SOC8 Appendix C Table 4 列 **10 mg/day**，Williams 15e Table 24.3 列 **10–25 mg/day**。Diane-35 的 **2 mg／錠** 是含 EE 的複方成分量。ENIGI 隊列中，合併 estradiol 時 **10 mg 組與較高劑量組的 T 抑制相近**，較高劑量組的 PRL 較高。回答時連到 **CPA 累積暴露與 meningioma**，以及本病例為何先核對實際服藥。 [ES 2017，Table 11](https://doi.org/10.1210/jc.2017-01658) · [WPATH SOC8，Appendix C](https://doi.org/10.1080/26895269.2022.2100644) · [Williams Ch.24，Table 24.3](../../04-Adult-Feminizing-Therapy.md) · [ENIGI 隊列](https://doi.org/10.1210/clinem/dgab427) · [EMA 安全資料](https://www.ema.europa.eu/en/documents/referral/cyproterone-article-31-referral-restrictions-use-cyproterone-due-meningioma-risk_en.pdf)
+
 ## 口試時，把順序說清楚
 
 1. **用一句話表述。** 成年人尋求女性化 GAHT，既往 EE／CPA 使用與末次給藥待釐清，目前 T 已抑低，合併一次收縮壓偏高、輕度 PRL 上升與血鉀資料缺失。
