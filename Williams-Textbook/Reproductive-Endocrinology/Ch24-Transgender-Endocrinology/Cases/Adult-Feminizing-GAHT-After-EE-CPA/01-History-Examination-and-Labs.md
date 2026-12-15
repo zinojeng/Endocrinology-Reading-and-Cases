@@ -33,12 +33,14 @@
 | **Total testosterone 約 0.35 ng/mL** | <ins>0.35 ng/mL＝35 ng/dL</ins>，落在 ES 女性化常用 T <50 ng/dL 目標內。近期 EE／CPA 使用可解釋低值，但抽血與最後一劑間隔未知。免疫分析於較低值的誤差可影響決策 | 先核對單位、用藥與採樣。轉換後複查。如果低值不可信、臨床表型與結果不一致或結果會改變處置，與檢驗科討論 LC–MS/MS。若疑 SHBG 明顯改變或總 T 與症狀不合，可考慮 SHBG／albumin 輔助判讀 |
 | **E2 低於報告下限** | 常規 E2 測的是 **17β-estradiol**。EE 的生物活性及總雌激素暴露無法用此數值衡量。內源性 E2 也可能因 T 降低、可芳香化底物減少而下降 | **勿用低 E2 判定應加 EE。** 轉用可測量的 17β-E2，按製劑與一致採樣時間追蹤。LC–MS/MS 提升 E2 定量品質的前提是檢驗以 E2 為分析物，若要量 EE 需另有經驗證的方法 |
 | **LH／FSH 低或低正常** | 和當下 T 偏低、近期性類固醇負回饋或 CPA 的抗 gonadotropin 效果相容 | 若證據顯示長時間未用荷爾蒙，卻持續低 T、伴其他垂體軸異常或壓迫症狀，再依 Ch.6／7 走下視丘－垂體鑑別。通常以 T、E2 和臨床結果作 GAHT 常規追蹤 |
-| **PRL 約 26 ng/mL，輕度高於報告上限** | 問抽血壓力、症狀、EE／CPA 等藥物。實驗室可能使用出生指定性別的區間，應核對參考區間、療程與檢測平台。本案所示 TSH／fT4 未明顯超出檢驗室區間，肌酸酐亦未升高 | 若無紅旗，安排安靜休息後重測，記錄換藥時間。若持續無症狀且輕度升高，可驗 macroprolactin。若持續且無合理解釋、進行性升高或有頭痛與視野等警訊，考慮垂體 MRI／專科評估 |
+| **PRL 約 26 ng/mL，輕度高於報告上限** | 問抽血壓力、症狀、EE／CPA 等藥物。實驗室可能使用出生指定性別的區間，應核對參考區間、療程與檢測平台。本案所示 TSH／fT4 未明顯超出檢驗室區間，肌酸酐亦未升高 | 若無紅旗，安排安靜休息後重測，記錄換藥時間。Pituitary Society 建議高於正常、但 **<5 倍檢驗上限（ULN）**時複測。若持續無症狀且輕度升高，可驗 macroprolactin。若持續且無合理解釋、進行性升高或有頭痛與視野等警訊，考慮垂體 MRI／專科評估 |
 | **Creatinine 未升高，K 未報告** | 腎功能單一數值無法代替血鉀。eGFR 受公式、輸入的 sex 及體組成影響 | 有使用 spironolactone 的可能，先補 **Na/K/Cr** 並記錄腎功能估算條件。若確診高血壓且準備做 ARR，優先協調採樣順序 |
 | **血糖／血脂需要確認** | 未知是否空腹的血糖無法直接套用 IFG 切點。兩筆 LDL 先確認哪筆是計算、哪筆用其他方法，以及 TG 與採樣狀態 | FPG 或 HbA1c、完整 lipid panel 依風險安排。若確認空腹血糖在 **100–125 mg/dL**，依 ADA 屬 IFG 範圍 |
 | **CBC、肝功能與性健康** | CBC 看 Hgb／Hct 和血小板趨勢，並使用合適的參考區間。孤立測值依參考值、症狀與持續性判斷。單一轉胺酶值不能代替完整肝功能資訊 | 查是否有 CBC 持續異常或肝病／口服 CPA 暴露等線索。按性行為、接觸部位及風險提供 HIV、梅毒及其他 STI 檢測、疫苗、PrEP 或避孕服務 |
 
 [ADLM 的 E2、T、PRL、Hb/Hct 與 creatinine 檢驗指引](https://academic.oup.com/jalm/article/11/4/887/8697410) · [UCSF 女性化治療與 EE 檢驗限制](https://transcare.ucsf.edu/guidelines/feminizing-hormone-therapy) · [Pituitary Society PRL 共識](https://www.nature.com/articles/s41574-023-00886-5) · [Nolan 等 GAHT 與 PRL 回顧](https://doi.org/10.3389/fendo.2025.1608108) · [ADA 2026 糖尿病診斷](https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926) · [CDC 依解剖與性行為評估 STI](https://www.cdc.gov/std/treatment-guidelines/trans.htm)
+
+**換成 17β-estradiol 後若 E2 仍偏低：**先確認劑型、用法、採血間隔及量測平台。部分免疫分析對口服 E2 可能低估，程度因平台而異。若結果與臨床不符且會改變劑量，可與檢驗科討論用 LC–MS/MS 確認。 [Cirrincione 等，E2 免疫分析偏差](https://pubmed.ncbi.nlm.nih.gov/35015702/)
 
 > 📌 **重點 (High-Yield)**
 >
