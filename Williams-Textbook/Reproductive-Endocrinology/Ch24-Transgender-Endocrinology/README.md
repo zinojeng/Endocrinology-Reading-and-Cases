@@ -22,6 +22,10 @@
 | 05 | [成人男性化治療、T 採樣、Hct 與出血](05-Adult-Masculinizing-Therapy.md) | Table 24.3、Box 24.5 |
 | 06 | [手術、器官篩檢與研究缺口](06-Surgery-Screening-and-Research.md) | Box 24.4–24.5、書頁 1131–1132 |
 
+## 臨床病例討論
+
+- [成人女性化 GAHT：曾使用 Diane-35 後的評估、換藥與追蹤](Cases/Adult-Feminizing-GAHT-After-EE-CPA/)
+
 ## ⭐ High-Yield 速記
 
 - **Tanner 2 確認青春期開始。** 同時評估需求、發育、同意和支持系統。治療前先談生育。
