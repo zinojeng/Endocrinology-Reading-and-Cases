@@ -1,30 +1,29 @@
-# FellowCamp 2026｜性發育、生殖內分泌與成人女性化 GAHT
+# FellowCamp 2026｜用一個病例複習性發育與女性化荷爾蒙
 
-[回 FellowCamp 2026](README.md) · [成人女性化 GAHT 病例](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/Cases/Adult-Feminizing-GAHT-After-EE-CPA/)
+[回 FellowCamp 2026](README.md) · [病例全文](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/Cases/Adult-Feminizing-GAHT-After-EE-CPA/) · [縮寫速查](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/Cases/Adult-Feminizing-GAHT-After-EE-CPA/README.md#常見縮寫)
 
-## 原投影片列了哪些讀頁
+## 原投影片請我們讀什麼？
 
-陳昱勳醫師備考原投影片 PDF 第 6 頁，在 **Sex** 分區列了 **SRY、LH、SHBG、LH pulse／T 分泌、男性低性腺功能、Klinefelter 和 Kallmann**。**Life span** 分區列了 **青春期延遲表格、鑑別與「444.transgender」**。這些是分割讀本的選讀提示。Williams 第 15 版的正式對照為 **Ch.21（書頁 845–914）**及 **Ch.24（書頁 1121–1132）**。以下為依課程、課本和本病例設計的複習方向。2024、2025 目前可核對到活動紀錄，兩屆的相關講義或正式考題仍未取得。 [原投影片 PDF，第 6 頁](_source/01-糖尿病-slides.pdf#page=6) · [解析文字，第 83–85 行](_source/01-糖尿病-slides-parsed.md?plain=1#L83-L85) · [2024 活動紀錄](https://www.endo-dm.org.tw/endo/history/event_content.asp?ID=136) · [2025 活動紀錄](https://www.endo-dm.org.tw/dia/news/calendar.asp?EduIn=1&MONTHNOW=6&YEARNOW=2025)
+陳昱勳醫師備考原投影片第 6 頁，有兩組和本病例直接相關的內容。
 
-## 最貼近本病例的四組準備
+- **Sex（性與生殖）**列了睪丸發育的 **SRY 基因**、黃體生成素（LH）如何分泌、性荷爾蒙結合球蛋白（SHBG）、睪固酮、低性腺功能，以及 Klinefelter、Kallmann。
+- **Life span（不同年齡階段）**列了青春期延遲的比較表和鑑別，也列了 **「444.transgender」**。444 是當時分割讀本的讀頁提示。翻 Williams 第 15 版時，可從 **Ch.21 性發育差異（845–914 頁）**及 **Ch.24 跨性別內分泌照護（1121–1132 頁）**開始。 [原投影片，第 6 頁](_source/01-糖尿病-slides.pdf#page=6) · [解析文字，第 83–85 行](_source/01-糖尿病-slides-parsed.md?plain=1#L83-L85)
 
-| 優先 | FellowCamp 的課程與讀頁 | 回到本病例的練習 |
+以下是依課程和病例延伸的複習題。2024、2025 目前能查到活動紀錄，相關講義或歷屆考題尚無法確認。 [2024 活動紀錄](https://www.endo-dm.org.tw/endo/history/event_content.asp?ID=136) · [2025 活動紀錄](https://www.endo-dm.org.tw/dia/news/calendar.asp?EduIn=1&MONTHNOW=6&YEARNOW=2025)
+
+## 從這個病例練四個問題
+
+| 口試可能這樣問 | 用白話怎麼答 | 回哪裡讀 |
 |---|---|---|
-| **1｜HPG 軸與治療中檢驗** | Sex 清單列 LH pulse、T 分泌與 SHBG。11 §1 講 GnRH 脈衝與回饋、§8 用 leuprolide 解釋先 flare、再 downregulation。04 §7 用基線 LH／FSH 與性類固醇定位 | 當前 **T 0.35 ng/mL＝35 ng/dL**，在女性化常用目標內。低 LH／FSH 可與 EE／CPA 使用後的回饋相容。先核對藥物與採樣，再辨別用藥後的抑制和歷史基線。 [11 性腺與生殖內分泌](11-性腺-生殖內分泌.md) · [04 動態試驗](04-內分泌動態試驗.md) |
-| **2｜性發育與 DSD／intersex 的定位** | 讀頁清單列 SRY、青春期延遲、男性低性腺功能、Klinefelter 與 Kallmann。再用 Ch.21 建立胎兒性發育與青少年／成人表型的對應 | 問**出生解剖、隱睪／尿道下裂、是否自發進入青春期**。若題幹有用藥前的特徵，用 **AMH／T／DHT／AR** 定位，練 CAIS、PAIS、性腺發育不全、SRD5A2 和 HSD17B3 的辨別。 [Ch.21 性發育](../../Williams-Textbook/Reproductive-Endocrinology/Ch21-Differences-of-Sex-Development/) · [病例 DSD 變題](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/Cases/Adult-Feminizing-GAHT-After-EE-CPA/03-Board-Review.md) |
-| **3｜成人女性化療程與身體變化** | Life span 有 transgender 選讀。具體臨床選項對照 **Ch.24 Table 24.3、Box 24.4** | 解釋 E2 測法為何無法量化 EE、怎樣轉成 17β-E2、停 CPA 後怎樣追蹤 T，以及乳房、體毛、聲音和性功能各自可期待什麼。 [Ch.24 成人女性化療程](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/04-Adult-Feminizing-Therapy.md) |
-| **4｜性功能與生育** | 備考投影片第 3 頁示範病例護照準備法。把 Ch.21 與 Ch.24 生育、性腺保留和手術段落套進病例 | 記得問性慾、勃起、射精、伴侶妊娠與生育目標。**精液分析回答有無可取得的精子。** 有意願時談冷凍與轉介，並能交代停藥後生精恢復的不確定性。 [原投影片，第 3 頁](_source/01-糖尿病-slides.pdf#page=3) · [Ch.24 手術與長期照護](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/06-Surgery-Screening-and-Research.md) |
+| **用過 Diane-35 的人，為什麼睪固酮和雌二醇報告都低？** | 這次睪固酮約 **35 ng/dL**，在女性化治療常用範圍內。藥可讓腦下垂體給睪丸的訊號變弱，睪固酮也下降。雌二醇（E2）的抽血測不準 Diane-35 裡的炔雌醇（EE）。先問末次服藥，再讀數字 | [11 性腺與生殖內分泌](11-性腺-生殖內分泌.md) · [04 性腺軸與動態試驗](04-內分泌動態試驗.md) |
+| **什麼時候要想性發育差異（DSD）？** | 先問出生時的解剖，例如隱睪或尿道下裂，再問用藥前青春期有沒有自然進行。若題幹又給了「有無子宮」「體毛稀少」或「青春期才開始明顯男性化」，用 Ch.21 比較是睪丸發育、荷爾蒙合成、轉換或受體作用的哪一步 | [Ch.21 性發育](../../Williams-Textbook/Reproductive-Endocrinology/Ch21-Differences-of-Sex-Development/) · [病例口試變題](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/Cases/Adult-Feminizing-GAHT-After-EE-CPA/03-Board-Review.md) |
+| **怎麼換藥、怎麼知道有沒有達到目標？** | 討論改用可測量的雌二醇。停了醋酸環丙孕酮（CPA）後，睪固酮可能回升，所以重新看用藥時點、抽血結果、女性化變化和性功能。一起問當事人最在意什麼 | [Ch.24 成人女性化療程，表 24.3 與追蹤框 24.4](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/04-Adult-Feminizing-Therapy.md) |
+| **用過荷爾蒙後還能談生育嗎？** | 先問當事人想不想要孩子、是否想保留精子。可用精液檢查了解目前情況，再談冷凍和轉介。有些人停藥後能恢復製造精子，但時間和機率因人而異 | [原投影片的病例護照方式，第 3 頁](_source/01-糖尿病-slides.pdf#page=3) · [Ch.24 手術與長期照護](../../Williams-Textbook/Reproductive-Endocrinology/Ch24-Transgender-Endocrinology/06-Surgery-Screening-and-Research.md) |
 
-## 按 FellowCamp 的分法複習
+## 第一遍、第二遍、考前三種讀法
 
-| 階段 | 讀法與練習 |
-|---|---|
-| **Fellow-1／第一遍** | 依 00 用 Williams 打底。順序為 **Ch.21 胎兒性發育 → Ch.6 gonadotropin 軸 → Ch.24 成人女性化**。先畫 **Sertoli／Leydig → AMH／T → DHT／AR**，再各用一個線索記 CAIS、SRD5A2 和性腺發育不全 |
-| **Fellow-2／第二遍** | 依 02 的三本柱，用 **FellowCamp 講義＋Williams＋指引**。先讀 11 §1、§8 和 04 §7，接原投影片的 SRY、SHBG、LH pulse 與青春期延遲選讀。用 Ch.21 比較三個題幹：**有無子宮、何時開始男性化、T／DHT 或 T／A4 如何變化** |
-| **考前／護照口試** | 練四句話。**問目標和用藥前發育 → 解 T、E2、LH／FSH → 交代轉換及取樣 → 說明性功能、生育與追蹤**。考官若加先天解剖或青春期線索，再打開 DSD 分支 |
+1. **Fellow-1 先讀懂正常發育。** 依 00 總綱讀 **Ch.21 胎兒性發育 → Ch.6 腦部怎麼調節性腺 → Ch.24 成人女性化**。先能解釋三句話。抗穆勒氏管荷爾蒙（AMH）影響子宮前身是否退化。睪固酮（T）支持男性內生殖道，雙氫睪固酮（DHT）幫助外生殖器發育。雄性素受體（AR）決定組織能不能回應。
+2. **Fellow-2 開始比較相似題目。** 依 02 的方法把**課程、Williams、臨床指引**一起看。讀 11 §1、§8 理解腦下垂體的訊號為何會先被刺激、之後再被抑制。讀 04 §7 練判讀 LH 與 FSH。接著用「有沒有子宮」「出生和青春期各是什麼情況」「哪一種荷爾蒙相對不足」比較 Ch.21 的變題。
+3. **考前用四句話交班。** 「我先問用藥前的發育和想要的變化。這次睪固酮已低，雌二醇的檢驗測不準先前的炔雌醇。我會討論換用雌二醇並追蹤睪固酮及性功能。最後問生育意願和是否想留精子。」 [00 備考總綱與年級分法](00-準讀版-如何準備專科考試-總整理.md) · [02 病例護照與準備策略](02-內分泌-專科考試重點.md) · [Ch.6 腦下垂體與性腺](../../Williams-Textbook/Hypothalamus-and-Pituitary/Ch06-Pituitary-Physiology-and-Diagnostic-Evaluation/05-Gonadotropin-Axis.md)
 
-[00 備考總綱與年級分法](00-準讀版-如何準備專科考試-總整理.md) · [02 口試護照及準備策略](02-內分泌-專科考試重點.md) · [Ch.6 Gonadotropin 軸](../../Williams-Textbook/Hypothalamus-and-Pituitary/Ch06-Pituitary-Physiology-and-Diagnostic-Evaluation/05-Gonadotropin-Axis.md)
-
-> **考前速記**
->
-> **胎兒期問構造，青春期問進程，成人換藥問目標和採血。** 把 **AMH、T、DHT、AR** 用在性發育定位，把 **T、E2、LH／FSH** 放回本病例的用藥時間軸。
+> **背完後問自己。** 如果題目把「用過 Diane-35 才測到低睪固酮」改成「用藥前就青春期延遲，睪固酮也低」，你的判讀會怎麼改？先確認當時的 LH、FSH 有沒有升高，再去看是睪丸反應不足，還是腦部給的刺激不足。

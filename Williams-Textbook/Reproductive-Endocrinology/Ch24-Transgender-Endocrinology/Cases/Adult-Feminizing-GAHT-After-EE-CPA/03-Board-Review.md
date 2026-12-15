@@ -1,43 +1,52 @@
-# 03｜專科口試｜性腺軸、性發育差異與成人女性化 GAHT
+# 03｜口試練習｜性發育、性腺軸和女性化治療
 
-[回病例](README.md) · [FellowCamp 閱讀路線](../../../../../FellowCamp/2026/病例延伸-成人女性化GAHT.md)
+[回病例](README.md) · [常見縮寫](README.md#常見縮寫) · [FellowCamp 閱讀路線](../../../../../FellowCamp/2026/病例延伸-成人女性化GAHT.md)
 
-**備考依據。** FellowCamp 2026 原投影片第 6 頁的 Sex／Life span 選讀包括 **SRY、LH／T 分泌、SHBG、Klinefelter、Kallmann、青春期延遲及 transgender**。下文是用 **Williams Ch.21＋Ch.24** 搭配這個病例設計的練習題。 [FellowCamp 原投影片，第 6 頁](../../../../../FellowCamp/2026/_source/01-糖尿病-slides.pdf#page=6)
+**課程從哪裡讀。** FellowCamp 2026 備考投影片第 6 頁列了睪丸發育的 **SRY 基因**、LH 與睪固酮分泌、性荷爾蒙結合球蛋白（SHBG）、青春期延遲及跨性別照護（transgender）。下面用 Williams Ch.21、Ch.24 和這個病例來練習。 [FellowCamp 原投影片，第 6 頁](../../../../../FellowCamp/2026/_source/01-糖尿病-slides.pdf#page=6)
 
-## 先把兩個時期講清楚
+## 性發育的四個詞，先一個一個記
 
-| 時期 | 要能畫出的路徑 | 口試要點 |
+| 看到這個詞 | 中文和意思 | 題目可以怎麼問 |
 |---|---|---|
-| **胎兒性發育** | SRY／SOX9 支持睪丸分化。**Sertoli → AMH** 促進 Müllerian duct 退化。**Leydig → T** 支持 Wolffian duct。**T → DHT** 經 SRD5A2 促進外生殖器和攝護腺分化。**AR** 介導雄性素在組織的作用 | 給定子宮、性腺、青春期或體毛資訊，先定位在**性腺分化、雄性素合成、轉換或受體作用**哪一層 |
-| **青春期至成人** | 脈衝 GnRH → LH／FSH。LH 刺激 Leydig 產生 T，FSH 與睪丸內 T 支持 Sertoli 功能及生精。性類固醇回饋調節軸線 | 本例已有治療暴露。EE／CPA 下 LH／FSH、T 低可與抑制相容。持續給 GnRH agonist 時，先 flare，後 downregulation |
-| **成人女性化療程** | 確認 EE／CPA 使用時序 → 改用可監測的 17β-E2 → 依新方案的 T、臨床目標、性功能與生育調整 | **T 0.35 ng/mL＝35 ng/dL**。低 E2 無法表示 EE 暴露不足。停 CPA 後追蹤 T，並問本人希望保留的功能 |
+| **AMH** | 抗穆勒氏管荷爾蒙（anti-Müllerian hormone）。胎兒睪丸的支持細胞（Sertoli cells）分泌 AMH，使穆勒氏管退化。這條管道原本可形成子宮、輸卵管及上段陰道 | 題目說有睪丸、無子宮，可先想胎兒期是不是有 AMH 作用 |
+| **T** | 睪固酮（testosterone）。胎兒睪丸的間質細胞（Leydig cells）製造 T，幫助沃夫氏管形成附睪、輸精管等構造 | 出現男性內生殖道構造時，回頭想胎兒期有沒有 T 以及組織能不能回應 |
+| **DHT** | 雙氫睪固酮（dihydrotestosterone）。第 2 型 5α 還原酶（由 **SRD5A2** 基因編碼）可把 T 轉成 DHT，幫助外生殖器及攝護腺分化 | 外生殖器男性化不足、青春期後男性化增加時，可考慮 T 轉成 DHT 的步驟 |
+| **AR** | 雄性素受體（androgen receptor）。T 和 DHT 要透過這個受體才能在相關組織發揮作用 | 即使有睪固酮，若受體無法正常回應，外生殖器和體毛等表現也會受影響 |
 
-[Williams Ch.21，Fig. 21.1–21.2](../../../Ch21-Differences-of-Sex-Development/01-Reproductive-Development-and-Mini-Puberty.md) · [FellowCamp 11，§1、§8](../../../../../FellowCamp/2026/11-性腺-生殖內分泌.md) · [Williams Ch.24，Table 24.3／Box 24.4](../../04-Adult-Feminizing-Therapy.md)
+**把時間接起來。** 胎兒期，**SRY 和 SOX9** 是協助睪丸分化的基因。到了青春期，下視丘會一陣一陣釋放**促性腺激素釋放激素（GnRH）**，讓腦下垂體分泌 **LH（黃體生成素）**和 **FSH（濾泡刺激素）**。LH 促使睪丸製造睪固酮，FSH 和睪丸內的睪固酮一起支持精子生成。若用長效 GnRH 促效劑持續刺激，腦下垂體會**先短暫反應，接著變得不敏感**。 [Williams Ch.21，性發育與青春期](../../../Ch21-Differences-of-Sex-Development/01-Reproductive-Development-and-Mini-Puberty.md) · [FellowCamp 11，§1、§8](../../../../../FellowCamp/2026/11-性腺-生殖內分泌.md)
 
-## 變題｜題幹加上發育線索，才把 DSD 納入鑑別
+> **白話記法。** **AMH 讓會形成子宮的管道退化，T 支持男性內生殖道，DHT 幫助外生殖器發育，AR 讓組織能回應。**
 
-下列是假設的獨立變題。解剖與生化線索需結合用藥史、發育時點及專科評估。
+## 考官如果加了新的發育線索
 
-| 若題幹改成…… | 優先想到 | 怎麼答理由 |
+**DSD（differences of sex development）**是性發育差異。下面各列是獨立的假想題目，練的是看懂**用藥前**的解剖、青春期和檢驗，再找出可能受影響的那一步。
+
+| 題目線索 | 先想到什麼 | 用白話說理由 |
 |---|---|---|
-| **原發性無月經、有乳房、陰毛／腋毛稀少，無子宮，疑有睪丸** | **CAIS**（完全型 androgen insensitivity） | 胎兒 Sertoli 細胞的 AMH 作用可解釋無子宮。AR 作用缺失解釋外部表型與性毛稀少。青春期芳香化可支持乳房發育 |
-| **46,XY、有子宮、乳房發育不足，T／E2 低、gonadotropins 高** | **完全性 46,XY 性腺發育不全** | 未形成有功能的睪丸，AMH 與性類固醇輸出均不足。遺傳確認、性腺風險與照護需由專科規劃 |
-| **出生男性化不足，青春期男性化增加，T/DHT 偏高** | **SRD5A2 缺陷** | T 轉成 DHT 的效率低。比值是線索，需看 T/DHT 的測法、年齡與刺激條件，按指徵分子確認 |
-| **出生男性化不足，青春期有男性化，T/A4 偏低** | **HSD17B3 缺陷** | A4 轉成 T 的步驟受影響。外周轉換可使青春期出現男性化，必要時由專科決定刺激試驗與分子確認 |
-| **外生殖器男性化程度不一、近端尿道下裂或隱睪** | **PAIS、部分性腺發育不全或合成障礙** | 題幹只有外觀不能定位。補內生殖道、睪丸位置、青春期、生化與分子資料 |
-| **用藥前就有延遲青春期或不孕** | 依 LH／FSH 分**原發性睪丸功能低下**與**中樞 GnRH／gonadotropin 不足** | 低 T＋高 gonadotropins，配合小而偏硬的睪丸可想到 Klinefelter。低 T＋低或未代償升高的 gonadotropins，配合嗅覺缺失可想到 Kallmann。以上用於未受外源性荷爾蒙影響的題幹 |
+| **一直沒來月經、有乳房、陰毛或腋毛少、無子宮，疑有睪丸** | **完全型雄性素不敏感症候群（CAIS，complete androgen insensitivity syndrome）** | 睪丸可以分泌 AMH，所以子宮未發育。雄性素受體無法正常作用，可解釋性毛較少。青春期部分睪固酮可轉成雌二醇，支持乳房發育 |
+| **46,XY（染色體結果）、有子宮、乳房發育不足，性荷爾蒙低，LH／FSH 高** | **完全性 46,XY 性腺發育不全** | 睪丸未發育成有功能的性腺，胎兒期 AMH 不足可解釋有子宮，青春期性荷爾蒙也不足。需由專科確認診斷和規劃照護 |
+| **出生時外生殖器男性化不足，青春期後男性化增加，睪固酮／雙氫睪固酮比值偏高** | **第 2 型 5α 還原酶缺乏（SRD5A2 缺陷）** | 睪固酮轉成雙氫睪固酮的效率低，所以前者相對比後者多。比值要和年齡、檢驗方法及採樣條件一起看 |
+| **出生時男性化不足，青春期後出現男性化，睪固酮／雄烯二酮比值偏低** | **第 3 型 17β 羥類固醇去氫酶缺乏（HSD17B3 缺陷）** | 雄烯二酮（androstenedione，A4）轉成睪固酮的步驟受影響，所以睪固酮相對較少。青春期其他組織的轉換仍可能帶來男性化 |
+| **出生時外生殖器男性化程度不一，有近端尿道下裂或隱睪** | **部分型雄性素不敏感症候群（PAIS，partial androgen insensitivity syndrome）**，也可能是性腺發育或合成問題 | 外觀可有重疊。要再看內生殖道、睪丸位置、青春期變化，配合需要的生化和遺傳檢查 |
+| **用藥前已延遲青春期或不孕** | 先看睪固酮低時，腦下垂體的 LH／FSH 有沒有升高 | **LH／FSH 高**像是上游一直催，但睪丸反應不足。若睪丸小而偏硬，想到 Klinefelter。**LH／FSH 偏低或沒有如預期升高**，要找上游訊號不足的原因。若同時聞不到氣味，想到 Kallmann |
 
-[Williams Ch.21，性染色體差異](../../../Ch21-Differences-of-Sex-Development/02-Sex-Chromosome-and-Ovotesticular-DSD.md) · [Williams Ch.21，雄性素合成與作用](../../../Ch21-Differences-of-Sex-Development/04-XY-Androgen-Synthesis-and-Action.md) · [英國 Society for Endocrinology DSD 指引](https://doi.org/10.1111/cen.14528) · [Endotext，46,XY DSD](https://www.ncbi.nlm.nih.gov/books/NBK279170/) · [Endocrine Society，原發與中樞性低性腺功能](https://academic.oup.com/jcem/article/103/5/1715/4939465)
+[Williams Ch.21，雄性素合成與作用](../../../Ch21-Differences-of-Sex-Development/04-XY-Androgen-Synthesis-and-Action.md) · [Williams Ch.21，性染色體差異](../../../Ch21-Differences-of-Sex-Development/02-Sex-Chromosome-and-Ovotesticular-DSD.md) · [英國 Society for Endocrinology 性發育差異指引](https://doi.org/10.1111/cen.14528) · [Endotext，46,XY 性發育差異](https://www.ncbi.nlm.nih.gov/books/NBK279170/) · [Endocrine Society，性腺功能低下指引](https://academic.oup.com/jcem/article/103/5/1715/4939465)
 
-> **記憶法｜「A 退 Müller、T 留 Wolff、D 塑外、AR 管反應」**
->
-> 如果題目給了比值，再用 **A4 → T → DHT** 判讀。**T/A4 低**想上游 T 生成，**T/DHT 高**想下游 DHT 轉換。
+**比值怎麼背。** 依序記 **雄烯二酮（A4）→ 睪固酮（T）→ 雙氫睪固酮（DHT）**。T/A4 低，想「前一種原料轉成 T 的效率低」。T/DHT 高，想「T 轉成 DHT 的效率低」。
 
-## 一分鐘口試
+## 兩個變題，示範怎麼推理
 
-1. **先問目標與起點。** 希望哪些女性化改變、哪些性功能要保留？用藥前青春期有無自行進展？有沒有早於治療的性發育線索？
-2. **用一句話解釋檢驗。** T 約 35 ng/dL，近期 EE／CPA 可解釋性腺軸抑制。常規 E2 無法量化 EE，因此先確認使用時序。
-3. **提出轉換與追蹤。** 共同決定 17β-E2 路徑，依新療程中一致採樣的 T／E2、臨床效果與性功能決定是否額外抑制 T。
-4. **問精子保存。** 有意願或未決定者，討論精液分析、凍存和生殖轉介。保有睪丸的解剖資訊可用來規劃，低 serum T 無法預測精液結果。
+### 變題一｜同樣是 46,XY，為什麼一位有子宮、一位沒有？
 
-**練習延伸。** 若追問 LH／FSH 低是不是中樞性低性腺功能，先交代 **用藥史與青春期時間軸**。若追問 DSD，要能具體說出哪項**用藥前的解剖、青春期或性腺功能線索**會改變檢查。
+先問**胎兒時是否有 AMH 作用**。完全型雄性素不敏感症候群（CAIS）是雄性素受體作用有問題，睪丸仍可製造 AMH，因此通常無子宮。完全性 46,XY 性腺發育不全則是胎兒期沒有形成有功能的睪丸，AMH 不足，子宮可以發育。青春期是否有乳房發育、性毛多寡及性荷爾蒙會再幫忙定位。 [Endotext，46,XY 性發育差異](https://www.ncbi.nlm.nih.gov/books/NBK279170/)
+
+### 變題二｜外生殖器出生時男性化較少，青春期卻逐漸男性化，先看哪裡？
+
+先把兩個時期分開。胎兒期，**雙氫睪固酮（DHT）**對外生殖器的發育很重要。青春期，**睪固酮（T）**升高可帶來其他男性化變化。若 T 相對充足、DHT 相對低，就想到 T 轉成 DHT 的步驟。若題目給的是**雄烯二酮多、睪固酮相對少**，再考慮更上游的睪固酮生成。兩種線索都需要結合採樣條件與專科評估。 [Williams Ch.21，雄性素合成與轉換](../../../Ch21-Differences-of-Sex-Development/04-XY-Androgen-Synthesis-and-Action.md) · [英國 Society for Endocrinology 性發育差異指引](https://doi.org/10.1111/cen.14528)
+
+## 套回本病例，一分鐘可以這樣說
+
+1. **我會先問**最希望改變什麼、想保留哪些性功能，以及用藥前的青春期是否自然進展。
+2. **這次睪固酮約 35 ng/dL。** 如果最近有用 Diane-35，這可能是用藥造成的抑制。Diane-35 裡的炔雌醇（EE），無法靠常規的雌二醇（E2）數值來估計。
+3. **我會和當事人討論換用雌二醇。** 換藥後記錄用藥和抽血時間，再看睪固酮有沒有回升、身體和性功能是否朝希望的方向改變。
+4. **我會主動問生育意願。** 想保留精子或還沒決定，可以談精液檢查、冷凍和生殖醫療轉介。 [Williams Ch.24，成人用藥與追蹤](../../04-Adult-Feminizing-Therapy.md) · [本病例｜換藥、性功能與生育](02-Treatment-and-Follow-Up.md)

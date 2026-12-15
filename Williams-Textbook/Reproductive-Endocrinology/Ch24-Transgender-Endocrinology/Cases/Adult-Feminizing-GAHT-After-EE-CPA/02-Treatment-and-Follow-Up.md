@@ -1,43 +1,45 @@
-# 02｜女性化療程、性功能、生育與追蹤
+# 02｜怎麼換藥、要追什麼、何時談生育
 
-[回病例](README.md) · [上一節｜性發育史與檢驗](01-History-Examination-and-Labs.md) · [下一節｜DSD 與口試](03-Board-Review.md)
+[回病例](README.md) · [常見縮寫](README.md#常見縮寫) · [上一節｜病史與抽血](01-History-Examination-and-Labs.md) · [下一節｜性發育與口試](03-Board-Review.md)
 
-## 從 EE／CPA 轉換時的三個決策
+## 這次門診先談三件事
 
-1. **先確認實際暴露與本人的目標。** 常見 Diane-35 每錠含 **EE 35 μg＋CPA 2 mg**。先查實際服法、是否仍在服用及最後一次用藥。詢問在乳房、體毛、聲音、體型和性功能中，哪兩項最想改變，哪些希望保留。曾自行取藥者一起確認可持續取得的製劑及追蹤方式。 [Diane-35 產品資料](https://www.bayer.com/sites/default/files/diane-35-smpc-oct-2022-0.pdf) · [WPATH SOC8 導論與 Ch.12](https://doi.org/10.1080/26895269.2022.2100644)
-2. **以 17β-estradiol 規劃新療程。** 避免以 EE 作女性化 GAHT。共同決定口服、經皮或其他適合的劑型，交代停原藥與開始新方案的時序。依製劑、個人風險、取得性與偏好選途徑。EE 和 17β-estradiol 無法用 E2 檢驗值直接換算。 [WPATH SOC8 §12.13–12.15](https://doi.org/10.1080/26895269.2022.2100644) · [Williams Ch.24，Table 24.3](../../04-Adult-Feminizing-Therapy.md)
-3. **討論睪丸 T 是否需要額外抑制。** 本次 T 約 **35 ng/dL**，在常用女性化治療目標內。停 CPA 後可能回升。依撤換後的 T、給藥及採檢時點、當事人希望的身體效果與性功能，共同決定是否及何時加用 T 抑制藥物。SOC8 對仍有睪丸且目標是接近典型女性性荷爾蒙濃度的適合對象，建議將 T 降低藥物納入療程。 [WPATH SOC8 §12.16](https://doi.org/10.1080/26895269.2022.2100644) · [Williams Ch.24，成人用藥](../../04-Adult-Feminizing-Therapy.md)
+1. **先看藥盒，再問當事人最在意什麼。** 常見的 Diane-35 每錠有 **炔雌醇（EE）35 微克**及 **醋酸環丙孕酮（CPA）2 毫克**。確認當事人怎麼吃、是否仍在吃、最後一次何時吃。再問最想改變什麼、哪些性功能希望保留。若之前自行取得藥物，也一起確認之後能穩定拿到哪種處方和回診安排。 [Diane-35 產品資料](https://www.bayer.com/sites/default/files/diane-35-smpc-oct-2022-0.pdf) · [WPATH 性別肯認照護標準第 8 版（SOC8）](https://doi.org/10.1080/26895269.2022.2100644)
+2. **把原來的炔雌醇換成 17β-雌二醇。** 性別肯認照護標準建議避免用 EE 作女性化治療。依藥品取得、個人風險和偏好一起選口服、貼片、凝膠或其他合適劑型，說清楚舊藥何時停、新藥何時開始。換成雌二醇後，可用報告上的 **E2（雌二醇濃度）**追蹤。兩種雌激素的劑量無法用舊的抽血數字換算。 [WPATH SOC8 §12.13–12.15](https://doi.org/10.1080/26895269.2022.2100644) · [Williams Ch.24，劑型比較表 24.3](../../04-Adult-Feminizing-Therapy.md)
+3. **再決定要不要另外壓低睪固酮。** 這次睪固酮（T）約 **35 ng/dL**，已在常用女性化目標內。停用 CPA 後，睪固酮有可能回升。依新療程的抽血、身體變化與當事人希望保留的性功能決定下一步。若仍有睪丸，且希望荷爾蒙濃度接近典型女性生理範圍，指引建議適合的對象將降低睪固酮的藥物納入討論。 [WPATH SOC8 §12.16](https://doi.org/10.1080/26895269.2022.2100644) · [Williams Ch.24，成人用藥](../../04-Adult-Feminizing-Therapy.md)
 
-### 性激素在哪個位置作用
+### 四種作用方式，用「哪一步被改變」來記
 
-| 作用位置 | 本案如何應用 |
+| 藥物 | 一句話講機轉 | 對本案的意思 |
+|---|---|---|
+| **雌二醇（E2）** | 提供雌激素作用，也向大腦回傳訊號，讓腦下垂體對睪丸的刺激減弱 | 可以同時影響女性化變化和睪固酮濃度。解讀抽血時需知道用法和時間 |
+| **醋酸環丙孕酮（CPA）** | 一方面透過黃體素樣作用，減少睪丸收到的刺激。另一方面阻擋雄性素受體（AR），減弱組織對雄性素的反應 | 是 Diane-35 裡同時影響睪固酮生成和作用的成分。換藥後要重新看睪固酮與臨床效果 |
+| **促性腺激素釋放激素促效劑（GnRH agonist）** | 持續給藥時，腦下垂體先短暫受到刺激（flare），接著受體變少、反應轉弱（downregulation） | 後期腦下垂體的 LH、FSH 訊號下降，睪丸製造的睪固酮也下降 |
+| **5α 還原酶抑制劑** | 減少睪固酮轉成雙氫睪固酮（DHT） | 可處理部分與 DHT 有關的問題，例如雄性素相關落髮。主要改變的是組織的 DHT 暴露 |
+
+[Williams Ch.24 女性化製劑比較](../../04-Adult-Feminizing-Therapy.md) · [Williams Ch.21 雄性素的生成與作用](../../../Ch21-Differences-of-Sex-Development/04-XY-Androgen-Synthesis-and-Action.md)
+
+## 病人常問的四件事
+
+| 問題 | 可以怎麼解釋 |
 |---|---|
-| **Estradiol → 雌激素受體與 HPG 負回饋** | 支持女性化變化，也可降低 gonadotropins 及睪丸 T 生成。依路徑和採樣時點解讀 E2 |
-| **CPA → progestogenic feedback ＋ AR 拮抗** | 可同時抑制 gonadotropins 與雄性素受體作用。停用後的 T 需重新評估。Diane-35 的複方含量和單方 CPA 研究劑量各自判讀 |
-| **GnRH agonist → 腦垂體受體** | 持續暴露先有短暫刺激，之後受體 downregulation，降低 LH／FSH 與睪丸 T。適用性依抑制需求、取得性與個人偏好 |
-| **5α-reductase inhibitor → T 轉成 DHT** | 可針對部分 DHT 相關表現，例如雄性素相關落髮。它處理組織對 DHT 的暴露，與降低睪丸 T 生成的策略作用位置不同 |
+| **乳房會長嗎？** | 大小與速度因人而異，皮膚和體脂分布也可能慢慢改變。乳房的變化可能持久。有一項成人試驗觀察到兩組睪固酮下降的程度不同，六個月後的乳房發育仍相近，所以回診要分開看抽血和外觀。 [Endocrine Society，女性化變化表 13](https://doi.org/10.1210/jc.2017-01658) · [Angus 等，隨機試驗](https://academic.oup.com/jcem/article/110/6/e1874/7759354) · [2026 勘誤](https://doi.org/10.1210/clinem/dgag473) |
+| **鬍鬚和聲音會變嗎？** | 體毛可能減少，粗鬍鬚通常變化有限，可另外談除毛。青春期已變低的聲音通常需要另外的語音或聲音服務。 [Endocrine Society，表 13](https://doi.org/10.1210/jc.2017-01658) · [WPATH SOC8 聲音章節](https://doi.org/10.1080/26895269.2022.2100644) |
+| **性慾、勃起和射精會怎樣？** | 先問當事人希望保留什麼。性慾、自發勃起和射精都可能改變。回診時問實際感受，以及是否有疼痛、困擾或想處理的功能變化。 [Endocrine Society，表 13](https://doi.org/10.1210/jc.2017-01658) · [美國生殖醫學會（ASRM）照護建議](https://www.asrm.org/practice-guidance/practice-committee-documents/transgender-and-gender-diverse-care-a-committee-opinion-2026/) |
+| **以前已經吃過荷爾蒙，還能凍精嗎？** | 仍有睪丸的人可以討論精液檢查和生殖轉介。有人停藥後恢復精子生成，多久會恢復、能不能恢復很難預測。如果有讓伴侶懷孕的可能且希望避孕，另外討論合適的方法。 [ASRM 生育照護](https://www.asrm.org/practice-guidance/practice-committee-documents/transgender-and-gender-diverse-care-a-committee-opinion-2026/) · [de Nie 等，停藥後精子生成病例系列](https://pubmed.ncbi.nlm.nih.gov/36652919/) |
 
-[Williams Ch.24 女性化製劑比較](../../04-Adult-Feminizing-Therapy.md) · [Williams Ch.21 的 T、DHT 與 AR](../../../Ch21-Differences-of-Sex-Development/04-XY-Androgen-Synthesis-and-Action.md)
+## 用三個回診情境練習調整
 
-## 女性化效果與性功能一起追蹤
-
-| 當事人關心的變化 | 共同決策要談到什麼 |
+| 假如下次回診是這樣 | 先想哪一步 |
 |---|---|
-| **乳房、皮膚、體脂分布** | 變化需要時間，程度因人而異。乳房發育可持久。臨床效果、T 和 E2 各自追蹤。成人試驗中，兩組 T 抑制的程度有差，六個月乳房發育結果仍未觀察到明顯組間差異。 [ES 指引，Table 13](https://doi.org/10.1210/jc.2017-01658) · [Angus 等，隨機試驗](https://academic.oup.com/jcem/article/110/6/e1874/7759354) · [2026 勘誤](https://doi.org/10.1210/clinem/dgag473) |
-| **鬍鬚、體毛、聲音** | 體毛可能減少，粗鬍鬚的變化通常有限，可討論除毛。青春期已變低的聲音通常需要另外的語音或聲音服務。 [ES 指引，Table 13](https://doi.org/10.1210/jc.2017-01658) · [WPATH SOC8，Ch.14](https://doi.org/10.1080/26895269.2022.2100644) |
-| **性慾、自發勃起、射精與性滿意** | 先問本人希望保留或減少的功能。性慾與自發勃起可能改變，回診時以本人經驗追蹤。若有疼痛、困擾或新出現的功能問題，再依性健康需求評估。 [ES 指引，Table 13](https://doi.org/10.1210/jc.2017-01658) · [ASRM 2026](https://www.asrm.org/practice-guidance/practice-committee-documents/transgender-and-gender-diverse-care-a-committee-opinion-2026/) |
-| **精子保存與伴侶生育** | 先釐清生育意願，再討論精液分析、精子冷凍與生殖轉介。仍保有睪丸而已用過 GAHT 者可安排評估。停藥後有人恢復生精，時間與個人恢復機率仍難預測。若有伴侶妊娠可能且希望避免懷孕，另談避孕。 [ASRM 2026](https://www.asrm.org/practice-guidance/practice-committee-documents/transgender-and-gender-diverse-care-a-committee-opinion-2026/) · [de Nie 等，停用 GAHT 後生精病例系列](https://pubmed.ncbi.nlm.nih.gov/36652919/) |
+| **睪固酮仍在目標內，也出現本人期待的變化** | 今天的療程有達到目前目標。核對抽血時點，問性功能是否符合期待，再安排定期追蹤 |
+| **停 CPA 後，睪固酮比原本高** | 先問新藥怎麼用、最近有沒有漏藥、抽血距離換貼片或注射多久。若確認睪固酮持續偏高，再依當事人的身體目標與想保留的功能，討論是否需要加上或調整抑制睪固酮的藥 |
+| **睪固酮低，但本人說乳房變化不明顯** | 分開看治療多久、本人希望的變化及雌二醇結果。睪固酮反映抑制的程度，乳房發育則由身體變化和時間評估。用相同的追蹤方法比較，檢驗和外觀各有自己的答案 |
 
-## 看什麼、何時看
+**為什麼這時還要談冷凍精子？** 抽血看的是血液裡的荷爾蒙，精液分析才看得到精液中的精子。已經使用過荷爾蒙兩年，仍可從現在的精液檢查談起。若想評估暫停治療後的生育機會，先討論多久能有結果、可能恢復的身體或性功能變化，以及當事人是否願意接受。 [Endocrine Society 女性化追蹤表](https://doi.org/10.1210/jc.2017-01658) · [UCSF 療程調整](https://transcare.ucsf.edu/guidelines/feminizing-hormone-therapy) · [ASRM 生育照護](https://www.asrm.org/practice-guidance/practice-committee-documents/transgender-and-gender-diverse-care-a-committee-opinion-2026/)
 
-| 何時 | 追蹤什麼 |
-|---|---|
-| **換療程前** | 核對末次 EE／CPA、知情決策、希望保留的功能和生育意願。訂一至兩個本人能追蹤的身體變化 |
-| **換療程後** | 首年或調藥期間約每 **3 個月**評估 T、E2 和臨床效果，必要時提早。成人要達到典型女性生理濃度時，常用參考為 **T <ins>&lt;50 ng/dL</ins>**、**E2 <ins>100–200 pg/mL</ins>**。固定或記錄相對給藥時點。貼片看更換時點、注射看給藥間隔及峰谷、凝膠採血避開塗藥處。T 回升時先確認用藥與採血，再與本人討論是否改變抑制方案 |
-| **穩定後／手術規劃** | 一般每年 **1–2 次**，依目標、手術與器官存留調整。若考慮性腺切除，術前重談精子保存。術後重新評估 T 抑制藥物需求、維持性類固醇補充與骨骼照護 |
+## 回診看什麼、何時看
 
-[Endocrine Society，Table 15](https://doi.org/10.1210/jc.2017-01658) · [ADLM 採檢指引，Table 3](https://academic.oup.com/jalm/article/11/4/887/8697410) · [Williams Ch.24 手術與器官照護](../../06-Surgery-Screening-and-Research.md)
-
-> **記憶法｜「問目標、看劑型、按時抽、追功能、談生育」**
->
-> 把**血中濃度、身體效果、性功能和生育**各自問清楚，再決定是否調藥。
+- **換藥前。** 確認最後一次吃藥的時間、想要的身體變化、想保留的性功能和生育意願。
+- **換藥後。** 首年或調藥期間通常約 **每 3 個月**評估。若以典型女性生理濃度為目標，常用參考是**睪固酮低於 50 ng/dL、雌二醇約 100–200 pg/mL**。因劑型而異，記錄抽血是換貼片、注射或用藥多久之後。使用凝膠時，採血處應避開曾塗藥的皮膚。若睪固酮回升，先看給藥、採血時間和當事人的實際感受，再決定是否調藥。
+- **穩定後及手術前後。** 一般每年評估 **1–2 次**，依治療效果和手術需求調整。若考慮切除睪丸，術前重談精子保存。術後重新評估抑制睪固酮的藥物是否還需要，並確認雌二醇補充和骨骼照護。 [Endocrine Society，追蹤表 15](https://doi.org/10.1210/jc.2017-01658) · [ADLM 採血注意事項，表 3](https://academic.oup.com/jalm/article/11/4/887/8697410) · [Williams Ch.24 手術與長期照護](../../06-Surgery-Screening-and-Research.md)
